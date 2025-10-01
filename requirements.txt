@@ -1,0 +1,35 @@
+# =====================================================
+# Requirements pour le projet NYC Taxi Pipeline
+# =====================================================
+
+# Connexion Snowflake
+snowflake-connector-python==3.6.0
+
+# Manipulation de données
+pandas==2.1.4
+pyarrow==14.0.2
+
+# HTTP requests
+requests==2.31.0
+
+# Barre de progression
+tqdm==4.66.1
+
+# Variables d'environnement
+python-dotenv==1.0.0
+
+# Optionnel : pour les visualisations locales
+# matplotlib==3.8.2
+# seaborn==0.13.0
+
+# Optionnel : pour les dashboards Streamlit
+# streamlit==1.29.0
+
+# Optionnel : pour l'orchestration avec Airflow
+# apache-airflow==2.8.0
+# apache-airflow-providers-snowflake==5.1.1
+
+# Optionnel : pour DBT Core
+# dbt-core==1.7.4
+# dbt-snowflake==1.7.1
+

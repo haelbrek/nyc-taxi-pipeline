@@ -1,0 +1,66 @@
+# =====================================================
+# .gitignore pour le projet NYC Taxi Pipeline
+# =====================================================
+
+# Données téléchargées
+data/
+*.parquet
+*.csv
+*.gz
+
+# Environnement virtuel Python
+venv/
+env/
+.venv/
+ENV/
+.conda/
+
+# Variables d'environnement et secrets
+.env
+.env.local
+secrets.yaml
+credentials.json
+
+# Fichiers Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# DBT
+dbt_packages/
+logs/
+target/
+dbt_modules/
+
+# Airflow
+airflow.db
+airflow.cfg
+logs/
+airflow-webserver.pid
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+
+# Temporaires
+tmp/
+temp/
+*.tmp
+
